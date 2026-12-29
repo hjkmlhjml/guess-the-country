@@ -1,0 +1,398 @@
+{
+  "dayKey": "2027-01-08",
+  "clues": [
+    {
+      "id": "letters-12-or-more",
+      "prompt": "Which country's name has at least 12 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "PNG",
+          "tier": 60
+        },
+        {
+          "code": "CAF",
+          "tier": 30
+        },
+        {
+          "code": "MKD",
+          "tier": 30
+        },
+        {
+          "code": "SLB",
+          "tier": 30
+        },
+        {
+          "code": "DOM",
+          "tier": 15
+        },
+        {
+          "code": "TKM",
+          "tier": 15
+        },
+        {
+          "code": "TTO",
+          "tier": 15
+        },
+        {
+          "code": "ARE",
+          "tier": 10
+        },
+        {
+          "code": "BIH",
+          "tier": 10
+        },
+        {
+          "code": "COD",
+          "tier": 10
+        },
+        {
+          "code": "COG",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-single-neighbor",
+      "prompt": "Which country shares a land border with exactly one other country?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "SMR",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "QAT",
+          "tier": 15
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "DNK",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IRL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-rus",
+      "prompt": "Which country shares a land border with Russia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "NOR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "EST",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "LVA",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french",
+      "prompt": "Which country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "BDI",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "TCD",
+          "tier": 60
+        },
+        {
+          "code": "TGO",
+          "tier": 60
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 30
+        },
+        {
+          "code": "COG",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-italian",
+      "prompt": "Which country has Italian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-doubly-landlocked",
+      "prompt": "Which country is doubly landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-z",
+      "prompt": "Which country's name begins with the letter Z?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "ZWE",
+          "tier": 100
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

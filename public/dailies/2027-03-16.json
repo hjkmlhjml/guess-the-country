@@ -1,0 +1,286 @@
+{
+  "dayKey": "2027-03-16",
+  "clues": [
+    {
+      "id": "border-arg",
+      "prompt": "Which country shares a land border with Argentina?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "URY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-transcontinental",
+      "prompt": "Which country spans more than one continent?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "TUR",
+          "tier": 30
+        },
+        {
+          "code": "RUS",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-black-sea",
+      "prompt": "Which country borders the Black Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "GEO",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-asia",
+      "prompt": "Which country is in Western Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "BHR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "QAT",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-melanesia",
+      "prompt": "Which country is in Melanesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tur",
+      "prompt": "Which country shares a land border with Turkey?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 85
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "GEO",
+          "tier": 85
+        },
+        {
+          "code": "SYR",
+          "tier": 60
+        },
+        {
+          "code": "GRC",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-bra",
+      "prompt": "Which country shares a land border with Brazil?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "FRA",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "PRY",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "BOL",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

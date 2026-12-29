@@ -1,0 +1,402 @@
+{
+  "dayKey": "2027-01-26",
+  "clues": [
+    {
+      "id": "fact-caspian-sea",
+      "prompt": "Which country borders the Caspian Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-k",
+      "prompt": "Which country's name begins with the letter K?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-v",
+      "prompt": "Which country's name begins with the letter V?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 15
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-arabic",
+      "prompt": "Which country has Arabic as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "DJI",
+          "tier": 85
+        },
+        {
+          "code": "ERI",
+          "tier": 85
+        },
+        {
+          "code": "TCD",
+          "tier": 85
+        },
+        {
+          "code": "ARE",
+          "tier": 60
+        },
+        {
+          "code": "BHR",
+          "tier": 60
+        },
+        {
+          "code": "MRT",
+          "tier": 60
+        },
+        {
+          "code": "DZA",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "PSE",
+          "tier": 30
+        },
+        {
+          "code": "QAT",
+          "tier": 30
+        },
+        {
+          "code": "SOM",
+          "tier": 30
+        },
+        {
+          "code": "TUN",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 15
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "LBY",
+          "tier": 15
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "MAR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-himalayas",
+      "prompt": "Which country contains part of the Himalayas?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "BTN",
+          "tier": 100
+        },
+        {
+          "code": "NPL",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-oceania",
+      "prompt": "Which country is in Oceania?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 60
+        },
+        {
+          "code": "VUT",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 30
+        },
+        {
+          "code": "PLW",
+          "tier": 30
+        },
+        {
+          "code": "PNG",
+          "tier": 30
+        },
+        {
+          "code": "SLB",
+          "tier": 15
+        },
+        {
+          "code": "TON",
+          "tier": 15
+        },
+        {
+          "code": "WSM",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "FJI",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-6",
+      "prompt": "Which country's name has exactly 6 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 60
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 60
+        },
+        {
+          "code": "MWI",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "GRC",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 15
+        },
+        {
+          "code": "JOR",
+          "tier": 15
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

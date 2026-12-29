@@ -1,0 +1,290 @@
+{
+  "dayKey": "2027-02-04",
+  "clues": [
+    {
+      "id": "letters-exact-9",
+      "prompt": "Which country's name has exactly 9 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swedish",
+      "prompt": "Which country has Swedish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "FIN",
+          "tier": 100
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-arg",
+      "prompt": "Which country shares a land border with Argentina?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "URY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ukr",
+      "prompt": "Which country shares a land border with Ukraine?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-mex",
+      "prompt": "Which country shares a land border with Mexico?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "GTM",
+          "tier": 100
+        },
+        {
+          "code": "BLZ",
+          "tier": 30
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-10",
+      "prompt": "Which country's name has exactly 10 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MNE",
+          "tier": 30
+        },
+        {
+          "code": "MRT",
+          "tier": 30
+        },
+        {
+          "code": "SSD",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "AZE",
+          "tier": 15
+        },
+        {
+          "code": "BGD",
+          "tier": 15
+        },
+        {
+          "code": "KAZ",
+          "tier": 15
+        },
+        {
+          "code": "LUX",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "PRK",
+          "tier": 15
+        },
+        {
+          "code": "SLV",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-cod",
+      "prompt": "Which country shares a land border with the Democratic Republic of the Congo?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "CAF",
+          "tier": 100
+        },
+        {
+          "code": "BDI",
+          "tier": 85
+        },
+        {
+          "code": "SSD",
+          "tier": 85
+        },
+        {
+          "code": "COG",
+          "tier": 60
+        },
+        {
+          "code": "AGO",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

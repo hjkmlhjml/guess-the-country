@@ -1,0 +1,370 @@
+{
+  "dayKey": "2027-04-09",
+  "clues": [
+    {
+      "id": "lang-turkish",
+      "prompt": "Which country has Turkish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-arabic",
+      "prompt": "Which country has Arabic as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "DJI",
+          "tier": 85
+        },
+        {
+          "code": "ERI",
+          "tier": 85
+        },
+        {
+          "code": "TCD",
+          "tier": 85
+        },
+        {
+          "code": "ARE",
+          "tier": 60
+        },
+        {
+          "code": "BHR",
+          "tier": 60
+        },
+        {
+          "code": "MRT",
+          "tier": 60
+        },
+        {
+          "code": "DZA",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "PSE",
+          "tier": 30
+        },
+        {
+          "code": "QAT",
+          "tier": 30
+        },
+        {
+          "code": "SOM",
+          "tier": 30
+        },
+        {
+          "code": "TUN",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 15
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "LBY",
+          "tier": 15
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "MAR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-south-eastern-asia",
+      "prompt": "Which country is in South-Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "KHM",
+          "tier": 60
+        },
+        {
+          "code": "MMR",
+          "tier": 60
+        },
+        {
+          "code": "MYS",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 30
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "SGP",
+          "tier": 15
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-micronesia",
+      "prompt": "Which country is in Micronesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 60
+        },
+        {
+          "code": "KIR",
+          "tier": 15
+        },
+        {
+          "code": "NRU",
+          "tier": 10
+        },
+        {
+          "code": "PLW",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-asia",
+      "prompt": "Which country is in Southern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "AFG",
+          "tier": 60
+        },
+        {
+          "code": "LKA",
+          "tier": 60
+        },
+        {
+          "code": "BGD",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 15
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-asia",
+      "prompt": "Which country is in Western Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "BHR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "QAT",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-europe",
+      "prompt": "Which country is in Northern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 30
+        },
+        {
+          "code": "ISL",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

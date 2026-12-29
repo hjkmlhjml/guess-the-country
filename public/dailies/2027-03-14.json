@@ -1,0 +1,318 @@
+{
+  "dayKey": "2027-03-14",
+  "clues": [
+    {
+      "id": "region-central-america",
+      "prompt": "Which country is in Central America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SLV",
+          "tier": 100
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 30
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-4",
+      "prompt": "Which country's name has exactly 4 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TCD",
+          "tier": 100
+        },
+        {
+          "code": "TGO",
+          "tier": 100
+        },
+        {
+          "code": "FJI",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "MLI",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-asia",
+      "prompt": "Which country is in Southern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "AFG",
+          "tier": 60
+        },
+        {
+          "code": "LKA",
+          "tier": 60
+        },
+        {
+          "code": "BGD",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 15
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-romanian",
+      "prompt": "Which country has Romanian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "ROU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-baltic-sea",
+      "prompt": "Which country borders the Baltic Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-8",
+      "prompt": "Which country's name has exactly 8 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "DMA",
+          "tier": 100
+        },
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "SWZ",
+          "tier": 85
+        },
+        {
+          "code": "MDV",
+          "tier": 60
+        },
+        {
+          "code": "BRB",
+          "tier": 30
+        },
+        {
+          "code": "DJI",
+          "tier": 30
+        },
+        {
+          "code": "LKA",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 15
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "HND",
+          "tier": 15
+        },
+        {
+          "code": "KHM",
+          "tier": 15
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "MYS",
+          "tier": 15
+        },
+        {
+          "code": "PRY",
+          "tier": 15
+        },
+        {
+          "code": "SVK",
+          "tier": 15
+        },
+        {
+          "code": "SVN",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-malay",
+      "prompt": "Which country has Malay as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "BRN",
+          "tier": 100
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "MYS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

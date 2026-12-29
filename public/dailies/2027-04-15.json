@@ -1,0 +1,422 @@
+{
+  "dayKey": "2027-04-15",
+  "clues": [
+    {
+      "id": "region-middle-africa",
+      "prompt": "Which country is in Middle Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "CAF",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 15
+        },
+        {
+          "code": "COG",
+          "tier": 15
+        },
+        {
+          "code": "AGO",
+          "tier": 10
+        },
+        {
+          "code": "CMR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-africa",
+      "prompt": "Which country is in Southern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-k",
+      "prompt": "Which country's name begins with the letter K?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-j",
+      "prompt": "Which country's name begins with the letter J?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "JAM",
+          "tier": 100
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-chn",
+      "prompt": "Which country shares a land border with China?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "PRK",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "LAO",
+          "tier": 15
+        },
+        {
+          "code": "MMR",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-europe-with-transcontinental",
+      "prompt": "Which country lies partly or wholly in Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MLT",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "MDA",
+          "tier": 60
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "ALB",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 30
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "CZE",
+          "tier": 30
+        },
+        {
+          "code": "EST",
+          "tier": 30
+        },
+        {
+          "code": "HRV",
+          "tier": 30
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "LTU",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "ROU",
+          "tier": 30
+        },
+        {
+          "code": "SVK",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DNK",
+          "tier": 15
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "ISL",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NLD",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ukr",
+      "prompt": "Which country shares a land border with Ukraine?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

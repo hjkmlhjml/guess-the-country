@@ -1,0 +1,290 @@
+{
+  "dayKey": "2027-03-17",
+  "clues": [
+    {
+      "id": "border-pol",
+      "prompt": "Which country shares a land border with Poland?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "DEU",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-europe",
+      "prompt": "Which country is in Western Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-z",
+      "prompt": "Which country's name begins with the letter Z?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "ZWE",
+          "tier": 100
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-asia",
+      "prompt": "Which Asian country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 85
+        },
+        {
+          "code": "TJK",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "BTN",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "ARM",
+          "tier": 10
+        },
+        {
+          "code": "LAO",
+          "tier": 10
+        },
+        {
+          "code": "NPL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-k",
+      "prompt": "Which country's name begins with the letter K?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-chn",
+      "prompt": "Which country shares a land border with China?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "PRK",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "LAO",
+          "tier": 15
+        },
+        {
+          "code": "MMR",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-europe",
+      "prompt": "Which country is in Eastern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "CZE",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

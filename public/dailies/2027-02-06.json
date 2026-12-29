@@ -1,0 +1,266 @@
+{
+  "dayKey": "2027-02-06",
+  "clues": [
+    {
+      "id": "border-ind",
+      "prompt": "Which country shares a land border with India?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "BTN",
+          "tier": 100
+        },
+        {
+          "code": "BGD",
+          "tier": 85
+        },
+        {
+          "code": "NPL",
+          "tier": 60
+        },
+        {
+          "code": "MMR",
+          "tier": 30
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-single-neighbor",
+      "prompt": "Which country shares a land border with exactly one other country?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "SMR",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "QAT",
+          "tier": 15
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "DNK",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IRL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-zaf",
+      "prompt": "Which country shares a land border with South Africa?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-europe",
+      "prompt": "Which country is in Northern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 30
+        },
+        {
+          "code": "ISL",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-enclave",
+      "prompt": "Which country is completely surrounded by a single other country?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-romanian",
+      "prompt": "Which country has Romanian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "ROU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-middle-africa",
+      "prompt": "Which country is in Middle Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "CAF",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 15
+        },
+        {
+          "code": "COG",
+          "tier": 15
+        },
+        {
+          "code": "AGO",
+          "tier": 10
+        },
+        {
+          "code": "CMR",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

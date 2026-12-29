@@ -1,0 +1,302 @@
+{
+  "dayKey": "2027-01-06",
+  "clues": [
+    {
+      "id": "fact-nordic-cross",
+      "prompt": "Which country has a Nordic cross on its national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "ISL",
+          "tier": 100
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-v",
+      "prompt": "Which country's name begins with the letter V?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 15
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-j",
+      "prompt": "Which country's name begins with the letter J?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "JAM",
+          "tier": 100
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-egy",
+      "prompt": "Which country shares a land border with Egypt?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PSE",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-6",
+      "prompt": "Which country's name has exactly 6 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 60
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 60
+        },
+        {
+          "code": "MWI",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "GRC",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 15
+        },
+        {
+          "code": "JOR",
+          "tier": 15
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-dutch",
+      "prompt": "Which country has Dutch as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "BEL",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-9",
+      "prompt": "Which country's name has exactly 9 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "dayKey": "2027-01-22",
+  "clues": [
+    {
+      "id": "fact-nordic-cross",
+      "prompt": "Which country has a Nordic cross on its national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "ISL",
+          "tier": 100
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-polynesia",
+      "prompt": "Which country is in Polynesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "TON",
+          "tier": 10
+        },
+        {
+          "code": "WSM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ita",
+      "prompt": "Which country shares a land border with Italy?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 85
+        },
+        {
+          "code": "SVN",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-turkish",
+      "prompt": "Which country has Turkish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swahili",
+      "prompt": "Which country has Swahili as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "RWA",
+          "tier": 100
+        },
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-cod",
+      "prompt": "Which country shares a land border with the Democratic Republic of the Congo?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "CAF",
+          "tier": 100
+        },
+        {
+          "code": "BDI",
+          "tier": 85
+        },
+        {
+          "code": "SSD",
+          "tier": 85
+        },
+        {
+          "code": "COG",
+          "tier": 60
+        },
+        {
+          "code": "AGO",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-v",
+      "prompt": "Which country's name begins with the letter V?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 15
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

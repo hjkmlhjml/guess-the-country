@@ -1,0 +1,318 @@
+{
+  "dayKey": "2027-03-10",
+  "clues": [
+    {
+      "id": "region-polynesia",
+      "prompt": "Which country is in Polynesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "TON",
+          "tier": 10
+        },
+        {
+          "code": "WSM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-south-america",
+      "prompt": "Which South American country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french-europe",
+      "prompt": "Which European country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "MCO",
+          "tier": 100
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-caspian-sea",
+      "prompt": "Which country borders the Caspian Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-6",
+      "prompt": "Which country's name has exactly 6 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 60
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 60
+        },
+        {
+          "code": "MWI",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "GRC",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 15
+        },
+        {
+          "code": "JOR",
+          "tier": 15
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-africa",
+      "prompt": "Which African country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "LSO",
+          "tier": 85
+        },
+        {
+          "code": "BFA",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "NER",
+          "tier": 15
+        },
+        {
+          "code": "TCD",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "MLI",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-nordic-cross",
+      "prompt": "Which country has a Nordic cross on its national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "ISL",
+          "tier": 100
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

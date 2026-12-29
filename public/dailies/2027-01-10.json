@@ -1,0 +1,466 @@
+{
+  "dayKey": "2027-01-10",
+  "clues": [
+    {
+      "id": "geo-no-land-borders",
+      "prompt": "Which country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "MUS",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 60
+        },
+        {
+          "code": "PLW",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MDV",
+          "tier": 30
+        },
+        {
+          "code": "MLT",
+          "tier": 30
+        },
+        {
+          "code": "TON",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "WSM",
+          "tier": 30
+        },
+        {
+          "code": "BHR",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "CYP",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "LKA",
+          "tier": 15
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "ISL",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-asia",
+      "prompt": "Which country is in Southern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "AFG",
+          "tier": 60
+        },
+        {
+          "code": "LKA",
+          "tier": 60
+        },
+        {
+          "code": "BGD",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 15
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-europe",
+      "prompt": "Which country is in Northern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 30
+        },
+        {
+          "code": "ISL",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-5",
+      "prompt": "Which country's name has exactly 5 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "NRU",
+          "tier": 100
+        },
+        {
+          "code": "PLW",
+          "tier": 100
+        },
+        {
+          "code": "MLT",
+          "tier": 85
+        },
+        {
+          "code": "TON",
+          "tier": 85
+        },
+        {
+          "code": "WSM",
+          "tier": 85
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "NER",
+          "tier": 60
+        },
+        {
+          "code": "GHA",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LBY",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "QAT",
+          "tier": 30
+        },
+        {
+          "code": "SDN",
+          "tier": 30
+        },
+        {
+          "code": "SYR",
+          "tier": 30
+        },
+        {
+          "code": "YEM",
+          "tier": 30
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-himalayas",
+      "prompt": "Which country contains part of the Himalayas?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "BTN",
+          "tier": 100
+        },
+        {
+          "code": "NPL",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ukr",
+      "prompt": "Which country shares a land border with Ukraine?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-deu",
+      "prompt": "Which country shares a land border with Germany?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LUX",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

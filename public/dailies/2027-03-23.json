@@ -1,0 +1,226 @@
+{
+  "dayKey": "2027-03-23",
+  "clues": [
+    {
+      "id": "letters-exact-11",
+      "prompt": "Which country's name has exactly 11 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "BFA",
+          "tier": 100
+        },
+        {
+          "code": "SLE",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        },
+        {
+          "code": "SAU",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-asia",
+      "prompt": "Which country is in Central Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 10
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-portuguese",
+      "prompt": "Which country has Portuguese as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "TLS",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-deu",
+      "prompt": "Which country shares a land border with Germany?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LUX",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-turkish",
+      "prompt": "Which country has Turkish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-himalayas",
+      "prompt": "Which country contains part of the Himalayas?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "BTN",
+          "tier": 100
+        },
+        {
+          "code": "NPL",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-polynesia",
+      "prompt": "Which country is in Polynesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "TON",
+          "tier": 10
+        },
+        {
+          "code": "WSM",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

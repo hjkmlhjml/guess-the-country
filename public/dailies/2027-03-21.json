@@ -1,0 +1,226 @@
+{
+  "dayKey": "2027-03-21",
+  "clues": [
+    {
+      "id": "geo-enclave",
+      "prompt": "Which country is completely surrounded by a single other country?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-oceania",
+      "prompt": "Which country is in Oceania?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 60
+        },
+        {
+          "code": "VUT",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 30
+        },
+        {
+          "code": "PLW",
+          "tier": 30
+        },
+        {
+          "code": "PNG",
+          "tier": 30
+        },
+        {
+          "code": "SLB",
+          "tier": 15
+        },
+        {
+          "code": "TON",
+          "tier": 15
+        },
+        {
+          "code": "WSM",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "FJI",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-micronesia",
+      "prompt": "Which country is in Micronesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 60
+        },
+        {
+          "code": "KIR",
+          "tier": 15
+        },
+        {
+          "code": "NRU",
+          "tier": 10
+        },
+        {
+          "code": "PLW",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-j",
+      "prompt": "Which country's name begins with the letter J?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "JAM",
+          "tier": 100
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swedish",
+      "prompt": "Which country has Swedish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "FIN",
+          "tier": 100
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-irn",
+      "prompt": "Which country shares a land border with Iran?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 85
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-middle-africa",
+      "prompt": "Which country is in Middle Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "CAF",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 15
+        },
+        {
+          "code": "COG",
+          "tier": 15
+        },
+        {
+          "code": "AGO",
+          "tier": 10
+        },
+        {
+          "code": "CMR",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

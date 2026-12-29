@@ -1,0 +1,346 @@
+{
+  "dayKey": "2027-03-25",
+  "clues": [
+    {
+      "id": "geo-landlocked-south-america",
+      "prompt": "Which South American country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-pol",
+      "prompt": "Which country shares a land border with Poland?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "DEU",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-fra",
+      "prompt": "Which country shares a land border with France?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "BRA",
+          "tier": 60
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-africa",
+      "prompt": "Which country is in Southern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-chn",
+      "prompt": "Which country shares a land border with China?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "PRK",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "LAO",
+          "tier": 15
+        },
+        {
+          "code": "MMR",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french",
+      "prompt": "Which country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "BDI",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "TCD",
+          "tier": 60
+        },
+        {
+          "code": "TGO",
+          "tier": 60
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 30
+        },
+        {
+          "code": "COG",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-baltic-sea",
+      "prompt": "Which country borders the Baltic Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

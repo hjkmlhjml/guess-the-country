@@ -1,0 +1,270 @@
+{
+  "dayKey": "2027-01-01",
+  "clues": [
+    {
+      "id": "region-western-africa",
+      "prompt": "Which country is in Western Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "GNB",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "BFA",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "MRT",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "NER",
+          "tier": 30
+        },
+        {
+          "code": "TGO",
+          "tier": 30
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "GHA",
+          "tier": 10
+        },
+        {
+          "code": "MLI",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-south-america",
+      "prompt": "Which South American country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-asia",
+      "prompt": "Which country is in Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "KOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-arg",
+      "prompt": "Which country shares a land border with Argentina?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "URY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-fra",
+      "prompt": "Which country shares a land border with France?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "BRA",
+          "tier": 60
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ind",
+      "prompt": "Which country shares a land border with India?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "BTN",
+          "tier": 100
+        },
+        {
+          "code": "BGD",
+          "tier": 85
+        },
+        {
+          "code": "NPL",
+          "tier": 60
+        },
+        {
+          "code": "MMR",
+          "tier": 30
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-4",
+      "prompt": "Which country's name has exactly 4 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TCD",
+          "tier": 100
+        },
+        {
+          "code": "TGO",
+          "tier": 100
+        },
+        {
+          "code": "FJI",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "MLI",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

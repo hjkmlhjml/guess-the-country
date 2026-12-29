@@ -1,0 +1,338 @@
+{
+  "dayKey": "2027-02-10",
+  "clues": [
+    {
+      "id": "border-egy",
+      "prompt": "Which country shares a land border with Egypt?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PSE",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-z",
+      "prompt": "Which country's name begins with the letter Z?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "ZWE",
+          "tier": 100
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island",
+      "prompt": "Which island country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "MUS",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 60
+        },
+        {
+          "code": "PLW",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MDV",
+          "tier": 30
+        },
+        {
+          "code": "MLT",
+          "tier": 30
+        },
+        {
+          "code": "TON",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "WSM",
+          "tier": 30
+        },
+        {
+          "code": "BHR",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "CYP",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "LKA",
+          "tier": 15
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "ISL",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-asia",
+      "prompt": "Which country is in Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "KOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-chn",
+      "prompt": "Which country shares a land border with China?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "PRK",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "LAO",
+          "tier": 15
+        },
+        {
+          "code": "MMR",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-africa",
+      "prompt": "Which country is in Northern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "DZA",
+          "tier": 100
+        },
+        {
+          "code": "TUN",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 60
+        },
+        {
+          "code": "MAR",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-doubly-landlocked",
+      "prompt": "Which country is doubly landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

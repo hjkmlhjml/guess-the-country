@@ -1,0 +1,290 @@
+{
+  "dayKey": "2027-04-04",
+  "clues": [
+    {
+      "id": "region-western-asia",
+      "prompt": "Which country is in Western Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "BHR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "QAT",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swahili",
+      "prompt": "Which country has Swahili as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "RWA",
+          "tier": 100
+        },
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-esp",
+      "prompt": "Which country shares a land border with Spain?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AND",
+          "tier": 100
+        },
+        {
+          "code": "MAR",
+          "tier": 60
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-10",
+      "prompt": "Which country's name has exactly 10 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MNE",
+          "tier": 30
+        },
+        {
+          "code": "MRT",
+          "tier": 30
+        },
+        {
+          "code": "SSD",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "AZE",
+          "tier": 15
+        },
+        {
+          "code": "BGD",
+          "tier": 15
+        },
+        {
+          "code": "KAZ",
+          "tier": 15
+        },
+        {
+          "code": "LUX",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "PRK",
+          "tier": 15
+        },
+        {
+          "code": "SLV",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-caspian-sea",
+      "prompt": "Which country borders the Caspian Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-mex",
+      "prompt": "Which country shares a land border with Mexico?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "GTM",
+          "tier": 100
+        },
+        {
+          "code": "BLZ",
+          "tier": 30
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-nordic-cross",
+      "prompt": "Which country has a Nordic cross on its national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "ISL",
+          "tier": 100
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

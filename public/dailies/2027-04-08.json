@@ -1,0 +1,278 @@
+{
+  "dayKey": "2027-04-08",
+  "clues": [
+    {
+      "id": "fact-square-flag",
+      "prompt": "Which country has a square national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "VAT",
+          "tier": 100
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-asia",
+      "prompt": "Which country is in Central Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 10
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french",
+      "prompt": "Which country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "BDI",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "TCD",
+          "tier": 60
+        },
+        {
+          "code": "TGO",
+          "tier": 60
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 30
+        },
+        {
+          "code": "COG",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-caspian-sea",
+      "prompt": "Which country borders the Caspian Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-dutch",
+      "prompt": "Which country has Dutch as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "BEL",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-south-america",
+      "prompt": "Which country is in South America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "GUY",
+          "tier": 85
+        },
+        {
+          "code": "PRY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CHL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-enclave",
+      "prompt": "Which country is completely surrounded by a single other country?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "dayKey": "2027-01-18",
+  "clues": [
+    {
+      "id": "geo-transcontinental",
+      "prompt": "Which country spans more than one continent?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "TUR",
+          "tier": 30
+        },
+        {
+          "code": "RUS",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-russian",
+      "prompt": "Which country has Russian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "KGZ",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-12-or-more",
+      "prompt": "Which country's name has at least 12 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "PNG",
+          "tier": 60
+        },
+        {
+          "code": "CAF",
+          "tier": 30
+        },
+        {
+          "code": "MKD",
+          "tier": 30
+        },
+        {
+          "code": "SLB",
+          "tier": 30
+        },
+        {
+          "code": "DOM",
+          "tier": 15
+        },
+        {
+          "code": "TKM",
+          "tier": 15
+        },
+        {
+          "code": "TTO",
+          "tier": 15
+        },
+        {
+          "code": "ARE",
+          "tier": 10
+        },
+        {
+          "code": "BIH",
+          "tier": 10
+        },
+        {
+          "code": "COD",
+          "tier": 10
+        },
+        {
+          "code": "COG",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-europe",
+      "prompt": "Which country is in Western Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-mex",
+      "prompt": "Which country shares a land border with Mexico?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "GTM",
+          "tier": 100
+        },
+        {
+          "code": "BLZ",
+          "tier": 30
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-malay",
+      "prompt": "Which country has Malay as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "BRN",
+          "tier": 100
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "MYS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-doubly-landlocked",
+      "prompt": "Which country is doubly landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "dayKey": "2027-02-02",
+  "clues": [
+    {
+      "id": "lang-portuguese",
+      "prompt": "Which country has Portuguese as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "TLS",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-asia",
+      "prompt": "Which Asian country is an island nation with no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "LKA",
+          "tier": 85
+        },
+        {
+          "code": "BHR",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-rus",
+      "prompt": "Which country shares a land border with Russia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "NOR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "EST",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "LVA",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-7",
+      "prompt": "Which country's name has exactly 7 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 60
+        },
+        {
+          "code": "ERI",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 60
+        },
+        {
+          "code": "MDA",
+          "tier": 60
+        },
+        {
+          "code": "ALB",
+          "tier": 30
+        },
+        {
+          "code": "ARM",
+          "tier": 30
+        },
+        {
+          "code": "BHR",
+          "tier": 30
+        },
+        {
+          "code": "BHS",
+          "tier": 30
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "CZE",
+          "tier": 30
+        },
+        {
+          "code": "DZA",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "EST",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "HRV",
+          "tier": 30
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "JAM",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "LBR",
+          "tier": 30
+        },
+        {
+          "code": "MMR",
+          "tier": 30
+        },
+        {
+          "code": "NAM",
+          "tier": 30
+        },
+        {
+          "code": "ROU",
+          "tier": 30
+        },
+        {
+          "code": "SEN",
+          "tier": 30
+        },
+        {
+          "code": "SOM",
+          "tier": 30
+        },
+        {
+          "code": "TUN",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "DNK",
+          "tier": 15
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "ISL",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "BEL",
+          "tier": 10
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "FIN",
+          "tier": 10
+        },
+        {
+          "code": "MAR",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        },
+        {
+          "code": "UKR",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-europe",
+      "prompt": "Which country is in Southern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "MLT",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "ALB",
+          "tier": 15
+        },
+        {
+          "code": "HRV",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-lake-victoria",
+      "prompt": "Which country borders Lake Victoria?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-deu",
+      "prompt": "Which country shares a land border with Germany?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LUX",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "dayKey": "2027-02-05",
+  "clues": [
+    {
+      "id": "border-chn",
+      "prompt": "Which country shares a land border with China?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "PRK",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "LAO",
+          "tier": 15
+        },
+        {
+          "code": "MMR",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-europe",
+      "prompt": "Which country is in Eastern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "CZE",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-j",
+      "prompt": "Which country's name begins with the letter J?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "JAM",
+          "tier": 100
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-south-america",
+      "prompt": "Which country is in South America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "GUY",
+          "tier": 85
+        },
+        {
+          "code": "PRY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CHL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-black-sea",
+      "prompt": "Which country borders the Black Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "GEO",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-k",
+      "prompt": "Which country's name begins with the letter K?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-fra",
+      "prompt": "Which country shares a land border with France?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "BRA",
+          "tier": 60
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

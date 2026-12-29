@@ -1,0 +1,314 @@
+{
+  "dayKey": "2027-02-22",
+  "clues": [
+    {
+      "id": "letters-starts-j",
+      "prompt": "Which country's name begins with the letter J?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "JAM",
+          "tier": 100
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-german",
+      "prompt": "Which country has German as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "LUX",
+          "tier": 85
+        },
+        {
+          "code": "BEL",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-micronesia",
+      "prompt": "Which country is in Micronesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 60
+        },
+        {
+          "code": "KIR",
+          "tier": 15
+        },
+        {
+          "code": "NRU",
+          "tier": 10
+        },
+        {
+          "code": "PLW",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-no-land-borders",
+      "prompt": "Which country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "MUS",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 60
+        },
+        {
+          "code": "PLW",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MDV",
+          "tier": 30
+        },
+        {
+          "code": "MLT",
+          "tier": 30
+        },
+        {
+          "code": "TON",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "WSM",
+          "tier": 30
+        },
+        {
+          "code": "BHR",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "CYP",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "LKA",
+          "tier": 15
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "ISL",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-italian",
+      "prompt": "Which country has Italian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-asia",
+      "prompt": "Which country is in Central Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 10
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-lake-victoria",
+      "prompt": "Which country borders Lake Victoria?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

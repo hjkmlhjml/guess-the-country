@@ -1,0 +1,434 @@
+{
+  "dayKey": "2027-04-01",
+  "clues": [
+    {
+      "id": "letters-starts-v",
+      "prompt": "Which country's name begins with the letter V?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 15
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-america",
+      "prompt": "Which country is in Central America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SLV",
+          "tier": 100
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 30
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-europe-with-transcontinental",
+      "prompt": "Which country lies partly or wholly in Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MLT",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "MDA",
+          "tier": 60
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "ALB",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 30
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "CZE",
+          "tier": 30
+        },
+        {
+          "code": "EST",
+          "tier": 30
+        },
+        {
+          "code": "HRV",
+          "tier": 30
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "LTU",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "ROU",
+          "tier": 30
+        },
+        {
+          "code": "SVK",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DNK",
+          "tier": 15
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "ISL",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NLD",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-black-sea",
+      "prompt": "Which country borders the Black Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "GEO",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-cod",
+      "prompt": "Which country shares a land border with the Democratic Republic of the Congo?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "CAF",
+          "tier": 100
+        },
+        {
+          "code": "BDI",
+          "tier": 85
+        },
+        {
+          "code": "SSD",
+          "tier": 85
+        },
+        {
+          "code": "COG",
+          "tier": 60
+        },
+        {
+          "code": "AGO",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-zaf",
+      "prompt": "Which country shares a land border with South Africa?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-caribbean",
+      "prompt": "Which country is in the Caribbean?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "ATG",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "GRD",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "HTI",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

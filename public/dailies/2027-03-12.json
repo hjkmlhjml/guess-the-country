@@ -1,0 +1,450 @@
+{
+  "dayKey": "2027-03-12",
+  "clues": [
+    {
+      "id": "lang-italian",
+      "prompt": "Which country has Italian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-5",
+      "prompt": "Which country's name has exactly 5 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "NRU",
+          "tier": 100
+        },
+        {
+          "code": "PLW",
+          "tier": 100
+        },
+        {
+          "code": "MLT",
+          "tier": 85
+        },
+        {
+          "code": "TON",
+          "tier": 85
+        },
+        {
+          "code": "WSM",
+          "tier": 85
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "NER",
+          "tier": 60
+        },
+        {
+          "code": "GHA",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LBY",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "QAT",
+          "tier": 30
+        },
+        {
+          "code": "SDN",
+          "tier": 30
+        },
+        {
+          "code": "SYR",
+          "tier": 30
+        },
+        {
+          "code": "YEM",
+          "tier": 30
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-with-land-border",
+      "prompt": "Which country lies entirely on islands yet shares a land border?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IDN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-danube",
+      "prompt": "Which country does the Danube River flow through or border?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "HRV",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "SRB",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked",
+      "prompt": "Which country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "SWZ",
+          "tier": 85
+        },
+        {
+          "code": "TKM",
+          "tier": 85
+        },
+        {
+          "code": "BFA",
+          "tier": 60
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MKD",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "TJK",
+          "tier": 60
+        },
+        {
+          "code": "AND",
+          "tier": 30
+        },
+        {
+          "code": "AZE",
+          "tier": 30
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "BTN",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MDA",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "NER",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "AFG",
+          "tier": 15
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "LUX",
+          "tier": 15
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "PRY",
+          "tier": 15
+        },
+        {
+          "code": "SVK",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "VAT",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "ARM",
+          "tier": 10
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "BLR",
+          "tier": 10
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "CZE",
+          "tier": 10
+        },
+        {
+          "code": "HUN",
+          "tier": 10
+        },
+        {
+          "code": "LAO",
+          "tier": 10
+        },
+        {
+          "code": "MLI",
+          "tier": 10
+        },
+        {
+          "code": "NPL",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "SRB",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-german",
+      "prompt": "Which country has German as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "LUX",
+          "tier": 85
+        },
+        {
+          "code": "BEL",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-lake-victoria",
+      "prompt": "Which country borders Lake Victoria?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "dayKey": "2027-02-27",
+  "clues": [
+    {
+      "id": "region-eastern-africa",
+      "prompt": "Which country is in Eastern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "SOM",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-asia",
+      "prompt": "Which country is in Central Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 10
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-russian",
+      "prompt": "Which country has Russian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "KGZ",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-europe",
+      "prompt": "Which country is in Western Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-baltic-sea",
+      "prompt": "Which country borders the Baltic Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-oceania",
+      "prompt": "Which country is in Oceania?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 60
+        },
+        {
+          "code": "VUT",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 30
+        },
+        {
+          "code": "PLW",
+          "tier": 30
+        },
+        {
+          "code": "PNG",
+          "tier": 30
+        },
+        {
+          "code": "SLB",
+          "tier": 15
+        },
+        {
+          "code": "TON",
+          "tier": 15
+        },
+        {
+          "code": "WSM",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "FJI",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-aut",
+      "prompt": "Which country shares a land border with Austria?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "SVN",
+          "tier": 85
+        },
+        {
+          "code": "CZE",
+          "tier": 60
+        },
+        {
+          "code": "SVK",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

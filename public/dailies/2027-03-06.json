@@ -1,0 +1,270 @@
+{
+  "dayKey": "2027-03-06",
+  "clues": [
+    {
+      "id": "letters-exact-9",
+      "prompt": "Which country's name has exactly 9 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-africa",
+      "prompt": "Which African country is an island nation with no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 30
+        },
+        {
+          "code": "CPV",
+          "tier": 15
+        },
+        {
+          "code": "MUS",
+          "tier": 15
+        },
+        {
+          "code": "MDG",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-five-sided-flag",
+      "prompt": "Which country has a five-sided national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "NPL",
+          "tier": 100
+        }
+      ]
+    },
+    {
+      "id": "lang-portuguese",
+      "prompt": "Which country has Portuguese as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "TLS",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-micronesia",
+      "prompt": "Which country is in Micronesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 60
+        },
+        {
+          "code": "KIR",
+          "tier": 15
+        },
+        {
+          "code": "NRU",
+          "tier": 10
+        },
+        {
+          "code": "PLW",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-south-eastern-asia",
+      "prompt": "Which country is in South-Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "KHM",
+          "tier": 60
+        },
+        {
+          "code": "MMR",
+          "tier": 60
+        },
+        {
+          "code": "MYS",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 30
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "SGP",
+          "tier": 15
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-cod",
+      "prompt": "Which country shares a land border with the Democratic Republic of the Congo?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "CAF",
+          "tier": 100
+        },
+        {
+          "code": "BDI",
+          "tier": 85
+        },
+        {
+          "code": "SSD",
+          "tier": 85
+        },
+        {
+          "code": "COG",
+          "tier": 60
+        },
+        {
+          "code": "AGO",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

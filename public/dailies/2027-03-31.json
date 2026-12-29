@@ -1,0 +1,422 @@
+{
+  "dayKey": "2027-03-31",
+  "clues": [
+    {
+      "id": "border-rus",
+      "prompt": "Which country shares a land border with Russia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "NOR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "EST",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "LVA",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-english-africa",
+      "prompt": "Which African country has English as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "ZWE",
+          "tier": 30
+        },
+        {
+          "code": "GHA",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tur",
+      "prompt": "Which country shares a land border with Turkey?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 85
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "GEO",
+          "tier": 85
+        },
+        {
+          "code": "SYR",
+          "tier": 60
+        },
+        {
+          "code": "GRC",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-irn",
+      "prompt": "Which country shares a land border with Iran?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 85
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-asia",
+      "prompt": "Which Asian country is an island nation with no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "LKA",
+          "tier": 85
+        },
+        {
+          "code": "BHR",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swedish",
+      "prompt": "Which country has Swedish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "FIN",
+          "tier": 100
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-6",
+      "prompt": "Which country's name has exactly 6 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 60
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 60
+        },
+        {
+          "code": "MWI",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "GRC",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 15
+        },
+        {
+          "code": "JOR",
+          "tier": 15
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NOR",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

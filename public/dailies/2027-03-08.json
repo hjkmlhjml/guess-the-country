@@ -1,0 +1,222 @@
+{
+  "dayKey": "2027-03-08",
+  "clues": [
+    {
+      "id": "region-middle-africa",
+      "prompt": "Which country is in Middle Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "CAF",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 15
+        },
+        {
+          "code": "COG",
+          "tier": 15
+        },
+        {
+          "code": "AGO",
+          "tier": 10
+        },
+        {
+          "code": "CMR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-asia",
+      "prompt": "Which Asian country is an island nation with no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "LKA",
+          "tier": 85
+        },
+        {
+          "code": "BHR",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-zaf",
+      "prompt": "Which country shares a land border with South Africa?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-arg",
+      "prompt": "Which country shares a land border with Argentina?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "URY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-turkish",
+      "prompt": "Which country has Turkish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-persian-family",
+      "prompt": "Which country has Persian, Dari, or Tajik as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-europe",
+      "prompt": "Which country is in Eastern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "CZE",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

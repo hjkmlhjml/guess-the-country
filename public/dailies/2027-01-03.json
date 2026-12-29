@@ -1,0 +1,390 @@
+{
+  "dayKey": "2027-01-03",
+  "clues": [
+    {
+      "id": "geo-landlocked",
+      "prompt": "Which country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "SWZ",
+          "tier": 85
+        },
+        {
+          "code": "TKM",
+          "tier": 85
+        },
+        {
+          "code": "BFA",
+          "tier": 60
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MKD",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "TJK",
+          "tier": 60
+        },
+        {
+          "code": "AND",
+          "tier": 30
+        },
+        {
+          "code": "AZE",
+          "tier": 30
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "BTN",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MDA",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "NER",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "AFG",
+          "tier": 15
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "LUX",
+          "tier": 15
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "PRY",
+          "tier": 15
+        },
+        {
+          "code": "SVK",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "VAT",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "ARM",
+          "tier": 10
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "BLR",
+          "tier": 10
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "CZE",
+          "tier": 10
+        },
+        {
+          "code": "HUN",
+          "tier": 10
+        },
+        {
+          "code": "LAO",
+          "tier": 10
+        },
+        {
+          "code": "MLI",
+          "tier": 10
+        },
+        {
+          "code": "NPL",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "SRB",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swahili",
+      "prompt": "Which country has Swahili as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "RWA",
+          "tier": 100
+        },
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-middle-africa",
+      "prompt": "Which country is in Middle Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "CAF",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 15
+        },
+        {
+          "code": "COG",
+          "tier": 15
+        },
+        {
+          "code": "AGO",
+          "tier": 10
+        },
+        {
+          "code": "CMR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ita",
+      "prompt": "Which country shares a land border with Italy?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 85
+        },
+        {
+          "code": "SVN",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-cod",
+      "prompt": "Which country shares a land border with the Democratic Republic of the Congo?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "CAF",
+          "tier": 100
+        },
+        {
+          "code": "BDI",
+          "tier": 85
+        },
+        {
+          "code": "SSD",
+          "tier": 85
+        },
+        {
+          "code": "COG",
+          "tier": 60
+        },
+        {
+          "code": "AGO",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-irn",
+      "prompt": "Which country shares a land border with Iran?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 85
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-caspian-sea",
+      "prompt": "Which country borders the Caspian Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

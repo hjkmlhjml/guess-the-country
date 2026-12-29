@@ -1,0 +1,310 @@
+{
+  "dayKey": "2027-03-03",
+  "clues": [
+    {
+      "id": "border-rus",
+      "prompt": "Which country shares a land border with Russia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "NOR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "EST",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "LVA",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-greek",
+      "prompt": "Which country has Greek as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-sau",
+      "prompt": "Which country shares a land border with Saudi Arabia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "QAT",
+          "tier": 85
+        },
+        {
+          "code": "KWT",
+          "tier": 60
+        },
+        {
+          "code": "YEM",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "JOR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-asia",
+      "prompt": "Which country is in Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "KOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-english-africa",
+      "prompt": "Which African country has English as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "ZWE",
+          "tier": 30
+        },
+        {
+          "code": "GHA",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-andes",
+      "prompt": "Which country contains part of the Andes?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "VEN",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "ECU",
+          "tier": 60
+        },
+        {
+          "code": "ARG",
+          "tier": 30
+        },
+        {
+          "code": "COL",
+          "tier": 15
+        },
+        {
+          "code": "CHL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-k",
+      "prompt": "Which country's name begins with the letter K?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

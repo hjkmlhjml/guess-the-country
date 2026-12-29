@@ -1,0 +1,314 @@
+{
+  "dayKey": "2027-02-15",
+  "clues": [
+    {
+      "id": "fact-baltic-sea",
+      "prompt": "Which country borders the Baltic Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "SWE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-single-neighbor",
+      "prompt": "Which country shares a land border with exactly one other country?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "SMR",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "QAT",
+          "tier": 15
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "DNK",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IRL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-caspian-sea",
+      "prompt": "Which country borders the Caspian Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-south-america",
+      "prompt": "Which South American country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swahili",
+      "prompt": "Which country has Swahili as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "RWA",
+          "tier": 100
+        },
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-fra",
+      "prompt": "Which country shares a land border with France?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "BRA",
+          "tier": 60
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-africa",
+      "prompt": "Which country is in Eastern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "SOM",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "dayKey": "2027-01-29",
+  "clues": [
+    {
+      "id": "region-central-asia",
+      "prompt": "Which country is in Central Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 10
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-polynesia",
+      "prompt": "Which country is in Polynesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "TON",
+          "tier": 10
+        },
+        {
+          "code": "WSM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-africa",
+      "prompt": "Which country is in Northern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "DZA",
+          "tier": 100
+        },
+        {
+          "code": "TUN",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 60
+        },
+        {
+          "code": "MAR",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french",
+      "prompt": "Which country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "BDI",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "TCD",
+          "tier": 60
+        },
+        {
+          "code": "TGO",
+          "tier": 60
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 30
+        },
+        {
+          "code": "COG",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-malay",
+      "prompt": "Which country has Malay as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "BRN",
+          "tier": 100
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "MYS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-europe",
+      "prompt": "Which country is in Western Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-esp",
+      "prompt": "Which country shares a land border with Spain?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AND",
+          "tier": 100
+        },
+        {
+          "code": "MAR",
+          "tier": 60
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

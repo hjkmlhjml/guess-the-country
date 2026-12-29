@@ -1,0 +1,202 @@
+{
+  "dayKey": "2027-01-28",
+  "clues": [
+    {
+      "id": "lang-turkish",
+      "prompt": "Which country has Turkish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-america",
+      "prompt": "Which country is in Central America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SLV",
+          "tier": 100
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 30
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-five-sided-flag",
+      "prompt": "Which country has a five-sided national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "NPL",
+          "tier": 100
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-europe",
+      "prompt": "Which European country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "MDA",
+          "tier": 60
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "SVK",
+          "tier": 30
+        },
+        {
+          "code": "BLR",
+          "tier": 15
+        },
+        {
+          "code": "CZE",
+          "tier": 15
+        },
+        {
+          "code": "HUN",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-greek",
+      "prompt": "Which country has Greek as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-swahili",
+      "prompt": "Which country has Swahili as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "RWA",
+          "tier": 100
+        },
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ita",
+      "prompt": "Which country shares a land border with Italy?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 85
+        },
+        {
+          "code": "SVN",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

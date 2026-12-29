@@ -1,0 +1,554 @@
+{
+  "dayKey": "2027-03-02",
+  "clues": [
+    {
+      "id": "geo-landlocked-south-america",
+      "prompt": "Which South American country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-10",
+      "prompt": "Which country's name has exactly 10 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MNE",
+          "tier": 30
+        },
+        {
+          "code": "MRT",
+          "tier": 30
+        },
+        {
+          "code": "SSD",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "AZE",
+          "tier": 15
+        },
+        {
+          "code": "BGD",
+          "tier": 15
+        },
+        {
+          "code": "KAZ",
+          "tier": 15
+        },
+        {
+          "code": "LUX",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "PRK",
+          "tier": 15
+        },
+        {
+          "code": "SLV",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island",
+      "prompt": "Which island country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "MUS",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 60
+        },
+        {
+          "code": "PLW",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MDV",
+          "tier": 30
+        },
+        {
+          "code": "MLT",
+          "tier": 30
+        },
+        {
+          "code": "TON",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "WSM",
+          "tier": 30
+        },
+        {
+          "code": "BHR",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "CYP",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "LKA",
+          "tier": 15
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "ISL",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-polynesia",
+      "prompt": "Which country is in Polynesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TUV",
+          "tier": 100
+        },
+        {
+          "code": "TON",
+          "tier": 10
+        },
+        {
+          "code": "WSM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-11",
+      "prompt": "Which country's name has exactly 11 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "BFA",
+          "tier": 100
+        },
+        {
+          "code": "SLE",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        },
+        {
+          "code": "SAU",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-enclave",
+      "prompt": "Which country is completely surrounded by a single other country?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-europe-with-transcontinental",
+      "prompt": "Which country lies partly or wholly in Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MLT",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "MDA",
+          "tier": 60
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "ALB",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 30
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "CZE",
+          "tier": 30
+        },
+        {
+          "code": "EST",
+          "tier": 30
+        },
+        {
+          "code": "HRV",
+          "tier": 30
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "LTU",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "ROU",
+          "tier": 30
+        },
+        {
+          "code": "SVK",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DNK",
+          "tier": 15
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "ISL",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NLD",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

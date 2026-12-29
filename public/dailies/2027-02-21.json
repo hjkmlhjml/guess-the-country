@@ -1,0 +1,506 @@
+{
+  "dayKey": "2027-02-21",
+  "clues": [
+    {
+      "id": "border-deu",
+      "prompt": "Which country shares a land border with Germany?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LUX",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-russian",
+      "prompt": "Which country has Russian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "KGZ",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-english-africa",
+      "prompt": "Which African country has English as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "ZWE",
+          "tier": 30
+        },
+        {
+          "code": "GHA",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-9",
+      "prompt": "Which country's name has exactly 9 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-europe-with-transcontinental",
+      "prompt": "Which country lies partly or wholly in Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LIE",
+          "tier": 85
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MLT",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "MDA",
+          "tier": 60
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "ALB",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 30
+        },
+        {
+          "code": "BLR",
+          "tier": 30
+        },
+        {
+          "code": "CZE",
+          "tier": 30
+        },
+        {
+          "code": "EST",
+          "tier": 30
+        },
+        {
+          "code": "HRV",
+          "tier": 30
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "LTU",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "ROU",
+          "tier": 30
+        },
+        {
+          "code": "SVK",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DNK",
+          "tier": 15
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "ISL",
+          "tier": 15
+        },
+        {
+          "code": "LVA",
+          "tier": 15
+        },
+        {
+          "code": "NLD",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-south-america",
+      "prompt": "Which country is in South America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "GUY",
+          "tier": 85
+        },
+        {
+          "code": "PRY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CHL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-square-flag",
+      "prompt": "Which country has a square national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "VAT",
+          "tier": 100
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

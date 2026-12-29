@@ -1,0 +1,290 @@
+{
+  "dayKey": "2027-01-09",
+  "clues": [
+    {
+      "id": "letters-exact-10",
+      "prompt": "Which country's name has exactly 10 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MNE",
+          "tier": 30
+        },
+        {
+          "code": "MRT",
+          "tier": 30
+        },
+        {
+          "code": "SSD",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "AZE",
+          "tier": 15
+        },
+        {
+          "code": "BGD",
+          "tier": 15
+        },
+        {
+          "code": "KAZ",
+          "tier": 15
+        },
+        {
+          "code": "LUX",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "PRK",
+          "tier": 15
+        },
+        {
+          "code": "SLV",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-asia",
+      "prompt": "Which country is in Western Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "BHR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "QAT",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-malay",
+      "prompt": "Which country has Malay as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "BRN",
+          "tier": 100
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "MYS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-enclave",
+      "prompt": "Which country is completely surrounded by a single other country?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-africa",
+      "prompt": "Which country is in Southern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-america",
+      "prompt": "Which country is in Central America?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SLV",
+          "tier": 100
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 30
+        },
+        {
+          "code": "BLZ",
+          "tier": 15
+        },
+        {
+          "code": "PAN",
+          "tier": 15
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-turkish",
+      "prompt": "Which country has Turkish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

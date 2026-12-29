@@ -1,0 +1,406 @@
+{
+  "dayKey": "2027-01-15",
+  "clues": [
+    {
+      "id": "fact-black-sea",
+      "prompt": "Which country borders the Black Sea?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "GEO",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "TUR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-africa",
+      "prompt": "Which country is in Western Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "GNB",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "BFA",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "MRT",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "NER",
+          "tier": 30
+        },
+        {
+          "code": "TGO",
+          "tier": 30
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "GHA",
+          "tier": 10
+        },
+        {
+          "code": "MLI",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-single-neighbor",
+      "prompt": "Which country shares a land border with exactly one other country?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "SMR",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "QAT",
+          "tier": 15
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "DNK",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IRL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-europe",
+      "prompt": "Which country is in Eastern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "CZE",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-europe",
+      "prompt": "Which country is in Northern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 30
+        },
+        {
+          "code": "ISL",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-spanish",
+      "prompt": "Which country has Spanish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "DOM",
+          "tier": 85
+        },
+        {
+          "code": "SLV",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PRY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "PAN",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "PER",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-portuguese",
+      "prompt": "Which country has Portuguese as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "TLS",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

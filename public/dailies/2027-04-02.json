@@ -1,0 +1,374 @@
+{
+  "dayKey": "2027-04-02",
+  "clues": [
+    {
+      "id": "geo-island-africa",
+      "prompt": "Which African country is an island nation with no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 30
+        },
+        {
+          "code": "CPV",
+          "tier": 15
+        },
+        {
+          "code": "MUS",
+          "tier": 15
+        },
+        {
+          "code": "MDG",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ita",
+      "prompt": "Which country shares a land border with Italy?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 85
+        },
+        {
+          "code": "SVN",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-landlocked-asia",
+      "prompt": "Which Asian country is landlocked?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 85
+        },
+        {
+          "code": "TJK",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "BTN",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "UZB",
+          "tier": 15
+        },
+        {
+          "code": "ARM",
+          "tier": 10
+        },
+        {
+          "code": "LAO",
+          "tier": 10
+        },
+        {
+          "code": "NPL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-no-land-borders",
+      "prompt": "Which country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "MHL",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "MUS",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 60
+        },
+        {
+          "code": "PLW",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MDV",
+          "tier": 30
+        },
+        {
+          "code": "MLT",
+          "tier": 30
+        },
+        {
+          "code": "TON",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "WSM",
+          "tier": 30
+        },
+        {
+          "code": "BHR",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "CYP",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "LKA",
+          "tier": 15
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "ISL",
+          "tier": 10
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        },
+        {
+          "code": "SGP",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-africa",
+      "prompt": "Which country is in Northern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "DZA",
+          "tier": 100
+        },
+        {
+          "code": "TUN",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 60
+        },
+        {
+          "code": "MAR",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-deu",
+      "prompt": "Which country shares a land border with Germany?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LUX",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "DNK",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "AUT",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "POL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-square-flag",
+      "prompt": "Which country has a square national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "VAT",
+          "tier": 100
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

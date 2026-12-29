@@ -1,0 +1,326 @@
+{
+  "dayKey": "2027-01-20",
+  "clues": [
+    {
+      "id": "lang-french-europe",
+      "prompt": "Which European country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "MCO",
+          "tier": 100
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-africa",
+      "prompt": "Which country is in Northern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "DZA",
+          "tier": 100
+        },
+        {
+          "code": "TUN",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 60
+        },
+        {
+          "code": "MAR",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-europe",
+      "prompt": "Which country is in Southern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "MLT",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "ALB",
+          "tier": 15
+        },
+        {
+          "code": "HRV",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-arg",
+      "prompt": "Which country shares a land border with Argentina?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "URY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tur",
+      "prompt": "Which country shares a land border with Turkey?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 85
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "GEO",
+          "tier": 85
+        },
+        {
+          "code": "SYR",
+          "tier": 60
+        },
+        {
+          "code": "GRC",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-j",
+      "prompt": "Which country's name begins with the letter J?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "JAM",
+          "tier": 100
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french",
+      "prompt": "Which country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "CAF",
+          "tier": 85
+        },
+        {
+          "code": "COM",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "VUT",
+          "tier": 85
+        },
+        {
+          "code": "BDI",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 60
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 60
+        },
+        {
+          "code": "TCD",
+          "tier": 60
+        },
+        {
+          "code": "TGO",
+          "tier": 60
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 30
+        },
+        {
+          "code": "COG",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 10
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

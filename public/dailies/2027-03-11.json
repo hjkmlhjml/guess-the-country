@@ -1,0 +1,302 @@
+{
+  "dayKey": "2027-03-11",
+  "clues": [
+    {
+      "id": "border-sau",
+      "prompt": "Which country shares a land border with Saudi Arabia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "QAT",
+          "tier": 85
+        },
+        {
+          "code": "KWT",
+          "tier": 60
+        },
+        {
+          "code": "YEM",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "JOR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-dutch",
+      "prompt": "Which country has Dutch as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "BEL",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-europe",
+      "prompt": "Which country is in Southern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "MLT",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "ALB",
+          "tier": 15
+        },
+        {
+          "code": "HRV",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-caribbean",
+      "prompt": "Which Caribbean country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "TTO",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 10
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "JAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-zaf",
+      "prompt": "Which country shares a land border with South Africa?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-mex",
+      "prompt": "Which country shares a land border with Mexico?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "GTM",
+          "tier": 100
+        },
+        {
+          "code": "BLZ",
+          "tier": 30
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-single-neighbor",
+      "prompt": "Which country shares a land border with exactly one other country?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "SMR",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "MCO",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 15
+        },
+        {
+          "code": "KOR",
+          "tier": 15
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "QAT",
+          "tier": 15
+        },
+        {
+          "code": "CAN",
+          "tier": 10
+        },
+        {
+          "code": "DNK",
+          "tier": 10
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IRL",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

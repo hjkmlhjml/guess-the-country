@@ -1,0 +1,318 @@
+{
+  "dayKey": "2027-03-26",
+  "clues": [
+    {
+      "id": "lang-spanish",
+      "prompt": "Which country has Spanish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "DOM",
+          "tier": 85
+        },
+        {
+          "code": "SLV",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PRY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "PAN",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "PER",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-9",
+      "prompt": "Which country's name has exactly 9 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-dutch",
+      "prompt": "Which country has Dutch as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "BEL",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tza",
+      "prompt": "Which country shares a land border with Tanzania?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "BDI",
+          "tier": 100
+        },
+        {
+          "code": "MWI",
+          "tier": 85
+        },
+        {
+          "code": "COD",
+          "tier": 60
+        },
+        {
+          "code": "MOZ",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-french-europe",
+      "prompt": "Which European country has French as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "MCO",
+          "tier": 100
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-transcontinental",
+      "prompt": "Which country spans more than one continent?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "GEO",
+          "tier": 60
+        },
+        {
+          "code": "TUR",
+          "tier": 30
+        },
+        {
+          "code": "RUS",
+          "tier": 15
+        },
+        {
+          "code": "EGY",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-4",
+      "prompt": "Which country's name has exactly 4 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TCD",
+          "tier": 100
+        },
+        {
+          "code": "TGO",
+          "tier": 100
+        },
+        {
+          "code": "FJI",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "MLI",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

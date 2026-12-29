@@ -1,0 +1,302 @@
+{
+  "dayKey": "2027-01-11",
+  "clues": [
+    {
+      "id": "border-aut",
+      "prompt": "Which country shares a land border with Austria?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "SVN",
+          "tier": 85
+        },
+        {
+          "code": "CZE",
+          "tier": 60
+        },
+        {
+          "code": "SVK",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tza",
+      "prompt": "Which country shares a land border with Tanzania?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "BDI",
+          "tier": 100
+        },
+        {
+          "code": "MWI",
+          "tier": 85
+        },
+        {
+          "code": "COD",
+          "tier": 60
+        },
+        {
+          "code": "MOZ",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-russian",
+      "prompt": "Which country has Russian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "KGZ",
+          "tier": 100
+        },
+        {
+          "code": "KAZ",
+          "tier": 60
+        },
+        {
+          "code": "BLR",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-danube",
+      "prompt": "Which country does the Danube River flow through or border?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "HRV",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "SRB",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-chn",
+      "prompt": "Which country shares a land border with China?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "PRK",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "MNG",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 30
+        },
+        {
+          "code": "LAO",
+          "tier": 15
+        },
+        {
+          "code": "MMR",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-mex",
+      "prompt": "Which country shares a land border with Mexico?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "GTM",
+          "tier": 100
+        },
+        {
+          "code": "BLZ",
+          "tier": 30
+        },
+        {
+          "code": "USA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-europe",
+      "prompt": "Which country is in Southern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "MKD",
+          "tier": 85
+        },
+        {
+          "code": "MNE",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "MLT",
+          "tier": 60
+        },
+        {
+          "code": "BIH",
+          "tier": 30
+        },
+        {
+          "code": "SVN",
+          "tier": 30
+        },
+        {
+          "code": "VAT",
+          "tier": 30
+        },
+        {
+          "code": "ALB",
+          "tier": 15
+        },
+        {
+          "code": "HRV",
+          "tier": 15
+        },
+        {
+          "code": "SRB",
+          "tier": 15
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

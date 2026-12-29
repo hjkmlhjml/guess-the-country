@@ -1,0 +1,270 @@
+{
+  "dayKey": "2027-03-24",
+  "clues": [
+    {
+      "id": "region-eastern-asia",
+      "prompt": "Which country is in Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "PRK",
+          "tier": 100
+        },
+        {
+          "code": "MNG",
+          "tier": 60
+        },
+        {
+          "code": "KOR",
+          "tier": 30
+        },
+        {
+          "code": "JPN",
+          "tier": 15
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-europe",
+      "prompt": "Which country is in Western Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "LUX",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-danube",
+      "prompt": "Which country does the Danube River flow through or border?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "HRV",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "SRB",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "UKR",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-southern-asia",
+      "prompt": "Which country is in Southern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MDV",
+          "tier": 100
+        },
+        {
+          "code": "BTN",
+          "tier": 85
+        },
+        {
+          "code": "AFG",
+          "tier": 60
+        },
+        {
+          "code": "LKA",
+          "tier": 60
+        },
+        {
+          "code": "BGD",
+          "tier": 30
+        },
+        {
+          "code": "NPL",
+          "tier": 15
+        },
+        {
+          "code": "PAK",
+          "tier": 15
+        },
+        {
+          "code": "IND",
+          "tier": 10
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-k",
+      "prompt": "Which country's name begins with the letter K?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 60
+        },
+        {
+          "code": "KAZ",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-german",
+      "prompt": "Which country has German as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "LIE",
+          "tier": 100
+        },
+        {
+          "code": "LUX",
+          "tier": 85
+        },
+        {
+          "code": "BEL",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-northern-europe",
+      "prompt": "Which country is in Northern Europe?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "EST",
+          "tier": 85
+        },
+        {
+          "code": "LVA",
+          "tier": 60
+        },
+        {
+          "code": "DNK",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 30
+        },
+        {
+          "code": "ISL",
+          "tier": 30
+        },
+        {
+          "code": "FIN",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "NOR",
+          "tier": 10
+        },
+        {
+          "code": "SWE",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

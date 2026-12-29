@@ -1,0 +1,354 @@
+{
+  "dayKey": "2027-01-05",
+  "clues": [
+    {
+      "id": "border-zaf",
+      "prompt": "Which country shares a land border with South Africa?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-11",
+      "prompt": "Which country's name has exactly 11 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "BFA",
+          "tier": 100
+        },
+        {
+          "code": "SLE",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        },
+        {
+          "code": "SAU",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-caribbean",
+      "prompt": "Which country is in the Caribbean?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "ATG",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "GRD",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "HTI",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-esp",
+      "prompt": "Which country shares a land border with Spain?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AND",
+          "tier": 100
+        },
+        {
+          "code": "MAR",
+          "tier": 60
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-portuguese",
+      "prompt": "Which country has Portuguese as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "GNB",
+          "tier": 60
+        },
+        {
+          "code": "TLS",
+          "tier": 60
+        },
+        {
+          "code": "CPV",
+          "tier": 30
+        },
+        {
+          "code": "AGO",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-8",
+      "prompt": "Which country's name has exactly 8 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "DMA",
+          "tier": 100
+        },
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "SWZ",
+          "tier": 85
+        },
+        {
+          "code": "MDV",
+          "tier": 60
+        },
+        {
+          "code": "BRB",
+          "tier": 30
+        },
+        {
+          "code": "DJI",
+          "tier": 30
+        },
+        {
+          "code": "LKA",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 15
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "HND",
+          "tier": 15
+        },
+        {
+          "code": "KHM",
+          "tier": 15
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "MYS",
+          "tier": 15
+        },
+        {
+          "code": "PRY",
+          "tier": 15
+        },
+        {
+          "code": "SVK",
+          "tier": 15
+        },
+        {
+          "code": "SVN",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-with-land-border",
+      "prompt": "Which country lies entirely on islands yet shares a land border?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IDN",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

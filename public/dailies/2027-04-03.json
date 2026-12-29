@@ -1,0 +1,218 @@
+{
+  "dayKey": "2027-04-03",
+  "clues": [
+    {
+      "id": "lang-greek",
+      "prompt": "Which country has Greek as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-malay",
+      "prompt": "Which country has Malay as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "BRN",
+          "tier": 100
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "MYS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-romanian",
+      "prompt": "Which country has Romanian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "ROU",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-bra",
+      "prompt": "Which country shares a land border with Brazil?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "FRA",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "PRY",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "BOL",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-middle-africa",
+      "prompt": "Which country is in Middle Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "GNQ",
+          "tier": 85
+        },
+        {
+          "code": "CAF",
+          "tier": 60
+        },
+        {
+          "code": "GAB",
+          "tier": 30
+        },
+        {
+          "code": "TCD",
+          "tier": 30
+        },
+        {
+          "code": "COD",
+          "tier": 15
+        },
+        {
+          "code": "COG",
+          "tier": 15
+        },
+        {
+          "code": "AGO",
+          "tier": 10
+        },
+        {
+          "code": "CMR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-11",
+      "prompt": "Which country's name has exactly 11 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "BFA",
+          "tier": 100
+        },
+        {
+          "code": "SLE",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        },
+        {
+          "code": "SAU",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-micronesia",
+      "prompt": "Which country is in Micronesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 60
+        },
+        {
+          "code": "KIR",
+          "tier": 15
+        },
+        {
+          "code": "NRU",
+          "tier": 10
+        },
+        {
+          "code": "PLW",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

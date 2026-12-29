@@ -1,0 +1,262 @@
+{
+  "dayKey": "2027-04-14",
+  "clues": [
+    {
+      "id": "border-cod",
+      "prompt": "Which country shares a land border with the Democratic Republic of the Congo?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "CAF",
+          "tier": 100
+        },
+        {
+          "code": "BDI",
+          "tier": 85
+        },
+        {
+          "code": "SSD",
+          "tier": 85
+        },
+        {
+          "code": "COG",
+          "tier": 60
+        },
+        {
+          "code": "AGO",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-11",
+      "prompt": "Which country's name has exactly 11 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "BFA",
+          "tier": 100
+        },
+        {
+          "code": "SLE",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        },
+        {
+          "code": "SAU",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-with-land-border",
+      "prompt": "Which country lies entirely on islands yet shares a land border?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IDN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tza",
+      "prompt": "Which country shares a land border with Tanzania?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "BDI",
+          "tier": 100
+        },
+        {
+          "code": "MWI",
+          "tier": 85
+        },
+        {
+          "code": "COD",
+          "tier": 60
+        },
+        {
+          "code": "MOZ",
+          "tier": 30
+        },
+        {
+          "code": "RWA",
+          "tier": 30
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-z",
+      "prompt": "Which country's name begins with the letter Z?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "ZWE",
+          "tier": 100
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-esp",
+      "prompt": "Which country shares a land border with Spain?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AND",
+          "tier": 100
+        },
+        {
+          "code": "MAR",
+          "tier": 60
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-caribbean",
+      "prompt": "Which Caribbean country has no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "ATG",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "GRD",
+          "tier": 30
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "TTO",
+          "tier": 15
+        },
+        {
+          "code": "BHS",
+          "tier": 10
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "JAM",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

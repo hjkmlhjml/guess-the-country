@@ -1,0 +1,306 @@
+{
+  "dayKey": "2027-02-03",
+  "clues": [
+    {
+      "id": "lang-italian",
+      "prompt": "Which country has Italian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-sau",
+      "prompt": "Which country shares a land border with Saudi Arabia?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "QAT",
+          "tier": 85
+        },
+        {
+          "code": "KWT",
+          "tier": 60
+        },
+        {
+          "code": "YEM",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "JOR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-egy",
+      "prompt": "Which country shares a land border with Egypt?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PSE",
+          "tier": 100
+        },
+        {
+          "code": "LBY",
+          "tier": 60
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-africa",
+      "prompt": "Which country is in Eastern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "SOM",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-irn",
+      "prompt": "Which country shares a land border with Iran?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 85
+        },
+        {
+          "code": "ARM",
+          "tier": 60
+        },
+        {
+          "code": "PAK",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-spanish",
+      "prompt": "Which country has Spanish as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "GNQ",
+          "tier": 100
+        },
+        {
+          "code": "DOM",
+          "tier": 85
+        },
+        {
+          "code": "SLV",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "HND",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PRY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "BOL",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 30
+        },
+        {
+          "code": "ECU",
+          "tier": 30
+        },
+        {
+          "code": "PAN",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "PER",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "MEX",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-persian-family",
+      "prompt": "Which country has Persian, Dari, or Tajik as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "TJK",
+          "tier": 100
+        },
+        {
+          "code": "AFG",
+          "tier": 30
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

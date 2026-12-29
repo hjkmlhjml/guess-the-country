@@ -9,7 +9,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest run",
-    "gen:clues": "node scripts/generate-clues.ts"
+    "gen:clues": "node scripts/generate-clues.ts",
+    "gen:dailies": "node scripts/generate-dailies.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

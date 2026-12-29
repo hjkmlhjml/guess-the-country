@@ -1,0 +1,258 @@
+{
+  "dayKey": "2027-01-12",
+  "clues": [
+    {
+      "id": "border-bra",
+      "prompt": "Which country shares a land border with Brazil?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "FRA",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "GUY",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "PRY",
+          "tier": 30
+        },
+        {
+          "code": "URY",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "BOL",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-italian",
+      "prompt": "Which country has Italian as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-africa",
+      "prompt": "Which African country is an island nation with no land borders?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "STP",
+          "tier": 100
+        },
+        {
+          "code": "COM",
+          "tier": 60
+        },
+        {
+          "code": "SYC",
+          "tier": 30
+        },
+        {
+          "code": "CPV",
+          "tier": 15
+        },
+        {
+          "code": "MUS",
+          "tier": 15
+        },
+        {
+          "code": "MDG",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-eastern-africa",
+      "prompt": "Which country is in Eastern Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "COM",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "DJI",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MDG",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "RWA",
+          "tier": 10
+        },
+        {
+          "code": "SOM",
+          "tier": 10
+        },
+        {
+          "code": "UGA",
+          "tier": 10
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-dutch",
+      "prompt": "Which country has Dutch as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "BEL",
+          "tier": 30
+        },
+        {
+          "code": "NLD",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-zaf",
+      "prompt": "Which country shares a land border with South Africa?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "MOZ",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-melanesia",
+      "prompt": "Which country is in Melanesia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "VUT",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 60
+        },
+        {
+          "code": "SLB",
+          "tier": 15
+        },
+        {
+          "code": "FJI",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

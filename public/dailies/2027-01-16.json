@@ -1,0 +1,330 @@
+{
+  "dayKey": "2027-01-16",
+  "clues": [
+    {
+      "id": "letters-exact-4",
+      "prompt": "Which country's name has exactly 4 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TCD",
+          "tier": 100
+        },
+        {
+          "code": "TGO",
+          "tier": 100
+        },
+        {
+          "code": "FJI",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "MLI",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-south-eastern-asia",
+      "prompt": "Which country is in South-Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "KHM",
+          "tier": 60
+        },
+        {
+          "code": "MMR",
+          "tier": 60
+        },
+        {
+          "code": "MYS",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 30
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "SGP",
+          "tier": 15
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-pol",
+      "prompt": "Which country shares a land border with Poland?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "LTU",
+          "tier": 100
+        },
+        {
+          "code": "CZE",
+          "tier": 85
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "UKR",
+          "tier": 30
+        },
+        {
+          "code": "DEU",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-english-africa",
+      "prompt": "Which African country has English as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "SWZ",
+          "tier": 100
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "SYC",
+          "tier": 85
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "LSO",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "SSD",
+          "tier": 60
+        },
+        {
+          "code": "BDI",
+          "tier": 30
+        },
+        {
+          "code": "BWA",
+          "tier": 30
+        },
+        {
+          "code": "CMR",
+          "tier": 30
+        },
+        {
+          "code": "ERI",
+          "tier": 30
+        },
+        {
+          "code": "MWI",
+          "tier": 30
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "ZWE",
+          "tier": 30
+        },
+        {
+          "code": "GHA",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "NAM",
+          "tier": 15
+        },
+        {
+          "code": "RWA",
+          "tier": 15
+        },
+        {
+          "code": "SDN",
+          "tier": 15
+        },
+        {
+          "code": "UGA",
+          "tier": 15
+        },
+        {
+          "code": "ZMB",
+          "tier": 15
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        },
+        {
+          "code": "ZAF",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-central-asia",
+      "prompt": "Which country is in Central Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TKM",
+          "tier": 100
+        },
+        {
+          "code": "KGZ",
+          "tier": 30
+        },
+        {
+          "code": "TJK",
+          "tier": 30
+        },
+        {
+          "code": "KAZ",
+          "tier": 10
+        },
+        {
+          "code": "UZB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-square-flag",
+      "prompt": "Which country has a square national flag?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "VAT",
+          "tier": 100
+        },
+        {
+          "code": "CHE",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-fra",
+      "prompt": "Which country shares a land border with France?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SUR",
+          "tier": 100
+        },
+        {
+          "code": "MCO",
+          "tier": 85
+        },
+        {
+          "code": "AND",
+          "tier": 60
+        },
+        {
+          "code": "BRA",
+          "tier": 60
+        },
+        {
+          "code": "LUX",
+          "tier": 30
+        },
+        {
+          "code": "BEL",
+          "tier": 15
+        },
+        {
+          "code": "CHE",
+          "tier": 15
+        },
+        {
+          "code": "DEU",
+          "tier": 10
+        },
+        {
+          "code": "ESP",
+          "tier": 10
+        },
+        {
+          "code": "ITA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "dayKey": "2027-04-06",
+  "clues": [
+    {
+      "id": "region-south-eastern-asia",
+      "prompt": "Which country is in South-Eastern Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "BRN",
+          "tier": 85
+        },
+        {
+          "code": "KHM",
+          "tier": 60
+        },
+        {
+          "code": "MMR",
+          "tier": 60
+        },
+        {
+          "code": "MYS",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "PHL",
+          "tier": 30
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "SGP",
+          "tier": 15
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        },
+        {
+          "code": "VNM",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ukr",
+      "prompt": "Which country shares a land border with Ukraine?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "MDA",
+          "tier": 100
+        },
+        {
+          "code": "SVK",
+          "tier": 85
+        },
+        {
+          "code": "BLR",
+          "tier": 60
+        },
+        {
+          "code": "ROU",
+          "tier": 60
+        },
+        {
+          "code": "HUN",
+          "tier": 30
+        },
+        {
+          "code": "POL",
+          "tier": 15
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "fact-andes",
+      "prompt": "Which country contains part of the Andes?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "VEN",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "ECU",
+          "tier": 60
+        },
+        {
+          "code": "ARG",
+          "tier": 30
+        },
+        {
+          "code": "COL",
+          "tier": 15
+        },
+        {
+          "code": "CHL",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "geo-island-with-land-border",
+      "prompt": "Which country lies entirely on islands yet shares a land border?",
+      "kind": "geography",
+      "answers": [
+        {
+          "code": "TLS",
+          "tier": 100
+        },
+        {
+          "code": "PNG",
+          "tier": 85
+        },
+        {
+          "code": "BRN",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "HTI",
+          "tier": 30
+        },
+        {
+          "code": "IRL",
+          "tier": 15
+        },
+        {
+          "code": "GBR",
+          "tier": 10
+        },
+        {
+          "code": "IDN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-arg",
+      "prompt": "Which country shares a land border with Argentina?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "PRY",
+          "tier": 100
+        },
+        {
+          "code": "URY",
+          "tier": 100
+        },
+        {
+          "code": "BOL",
+          "tier": 60
+        },
+        {
+          "code": "CHL",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-africa",
+      "prompt": "Which country is in Western Africa?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "GNB",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "BFA",
+          "tier": 60
+        },
+        {
+          "code": "GMB",
+          "tier": 60
+        },
+        {
+          "code": "MRT",
+          "tier": 60
+        },
+        {
+          "code": "SLE",
+          "tier": 60
+        },
+        {
+          "code": "BEN",
+          "tier": 30
+        },
+        {
+          "code": "CIV",
+          "tier": 30
+        },
+        {
+          "code": "NER",
+          "tier": 30
+        },
+        {
+          "code": "TGO",
+          "tier": 30
+        },
+        {
+          "code": "GIN",
+          "tier": 15
+        },
+        {
+          "code": "LBR",
+          "tier": 15
+        },
+        {
+          "code": "SEN",
+          "tier": 15
+        },
+        {
+          "code": "GHA",
+          "tier": 10
+        },
+        {
+          "code": "MLI",
+          "tier": 10
+        },
+        {
+          "code": "NGA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-eight-or-more",
+      "prompt": "Which country shares a land border with at least 8 countries?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TZA",
+          "tier": 100
+        },
+        {
+          "code": "COD",
+          "tier": 85
+        },
+        {
+          "code": "SRB",
+          "tier": 60
+        },
+        {
+          "code": "ZMB",
+          "tier": 60
+        },
+        {
+          "code": "AUT",
+          "tier": 30
+        },
+        {
+          "code": "TUR",
+          "tier": 30
+        },
+        {
+          "code": "DEU",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

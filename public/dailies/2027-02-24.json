@@ -1,0 +1,386 @@
+{
+  "dayKey": "2027-02-24",
+  "clues": [
+    {
+      "id": "letters-exact-4",
+      "prompt": "Which country's name has exactly 4 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "TCD",
+          "tier": 100
+        },
+        {
+          "code": "TGO",
+          "tier": 100
+        },
+        {
+          "code": "FJI",
+          "tier": 60
+        },
+        {
+          "code": "LAO",
+          "tier": 30
+        },
+        {
+          "code": "MLI",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 30
+        },
+        {
+          "code": "CUB",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "PER",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-western-asia",
+      "prompt": "Which country is in Western Asia?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "ARE",
+          "tier": 100
+        },
+        {
+          "code": "BHR",
+          "tier": 85
+        },
+        {
+          "code": "AZE",
+          "tier": 60
+        },
+        {
+          "code": "CYP",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "QAT",
+          "tier": 60
+        },
+        {
+          "code": "ARM",
+          "tier": 30
+        },
+        {
+          "code": "GEO",
+          "tier": 30
+        },
+        {
+          "code": "JOR",
+          "tier": 30
+        },
+        {
+          "code": "KWT",
+          "tier": 30
+        },
+        {
+          "code": "LBN",
+          "tier": 30
+        },
+        {
+          "code": "OMN",
+          "tier": 15
+        },
+        {
+          "code": "SAU",
+          "tier": 15
+        },
+        {
+          "code": "SYR",
+          "tier": 15
+        },
+        {
+          "code": "YEM",
+          "tier": 15
+        },
+        {
+          "code": "IRQ",
+          "tier": 10
+        },
+        {
+          "code": "ISR",
+          "tier": 10
+        },
+        {
+          "code": "TUR",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-starts-z",
+      "prompt": "Which country's name begins with the letter Z?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "ZWE",
+          "tier": 100
+        },
+        {
+          "code": "ZMB",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-eight-or-more",
+      "prompt": "Which country shares a land border with at least 8 countries?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "TZA",
+          "tier": 100
+        },
+        {
+          "code": "COD",
+          "tier": 85
+        },
+        {
+          "code": "SRB",
+          "tier": 60
+        },
+        {
+          "code": "ZMB",
+          "tier": 60
+        },
+        {
+          "code": "AUT",
+          "tier": 30
+        },
+        {
+          "code": "TUR",
+          "tier": 30
+        },
+        {
+          "code": "DEU",
+          "tier": 15
+        },
+        {
+          "code": "BRA",
+          "tier": 10
+        },
+        {
+          "code": "CHN",
+          "tier": 10
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        },
+        {
+          "code": "RUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-esp",
+      "prompt": "Which country shares a land border with Spain?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AND",
+          "tier": 100
+        },
+        {
+          "code": "MAR",
+          "tier": 60
+        },
+        {
+          "code": "PRT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-caribbean",
+      "prompt": "Which country is in the Caribbean?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "KNA",
+          "tier": 100
+        },
+        {
+          "code": "VCT",
+          "tier": 100
+        },
+        {
+          "code": "ATG",
+          "tier": 85
+        },
+        {
+          "code": "DMA",
+          "tier": 85
+        },
+        {
+          "code": "GRD",
+          "tier": 60
+        },
+        {
+          "code": "LCA",
+          "tier": 60
+        },
+        {
+          "code": "DOM",
+          "tier": 30
+        },
+        {
+          "code": "TTO",
+          "tier": 30
+        },
+        {
+          "code": "BHS",
+          "tier": 15
+        },
+        {
+          "code": "BRB",
+          "tier": 15
+        },
+        {
+          "code": "JAM",
+          "tier": 15
+        },
+        {
+          "code": "CUB",
+          "tier": 10
+        },
+        {
+          "code": "HTI",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-8",
+      "prompt": "Which country's name has exactly 8 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "DMA",
+          "tier": 100
+        },
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "SWZ",
+          "tier": 85
+        },
+        {
+          "code": "MDV",
+          "tier": 60
+        },
+        {
+          "code": "BRB",
+          "tier": 30
+        },
+        {
+          "code": "DJI",
+          "tier": 30
+        },
+        {
+          "code": "LKA",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 15
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "HND",
+          "tier": 15
+        },
+        {
+          "code": "KHM",
+          "tier": 15
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "MYS",
+          "tier": 15
+        },
+        {
+          "code": "PRY",
+          "tier": 15
+        },
+        {
+          "code": "SVK",
+          "tier": 15
+        },
+        {
+          "code": "SVN",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "dayKey": "2027-04-13",
+  "clues": [
+    {
+      "id": "fact-lake-victoria",
+      "prompt": "Which country borders Lake Victoria?",
+      "kind": "fact",
+      "answers": [
+        {
+          "code": "UGA",
+          "tier": 100
+        },
+        {
+          "code": "TZA",
+          "tier": 30
+        },
+        {
+          "code": "KEN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-9",
+      "prompt": "Which country's name has exactly 9 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "CPV",
+          "tier": 85
+        },
+        {
+          "code": "MUS",
+          "tier": 85
+        },
+        {
+          "code": "CRI",
+          "tier": 60
+        },
+        {
+          "code": "GTM",
+          "tier": 60
+        },
+        {
+          "code": "LTU",
+          "tier": 60
+        },
+        {
+          "code": "NIC",
+          "tier": 60
+        },
+        {
+          "code": "PSE",
+          "tier": 60
+        },
+        {
+          "code": "VEN",
+          "tier": 60
+        },
+        {
+          "code": "SGP",
+          "tier": 30
+        },
+        {
+          "code": "ARG",
+          "tier": 15
+        },
+        {
+          "code": "IDN",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "letters-exact-8",
+      "prompt": "Which country's name has exactly 8 letters?",
+      "kind": "letter-count",
+      "answers": [
+        {
+          "code": "DMA",
+          "tier": 100
+        },
+        {
+          "code": "KIR",
+          "tier": 100
+        },
+        {
+          "code": "SUR",
+          "tier": 85
+        },
+        {
+          "code": "SWZ",
+          "tier": 85
+        },
+        {
+          "code": "MDV",
+          "tier": 60
+        },
+        {
+          "code": "BRB",
+          "tier": 30
+        },
+        {
+          "code": "DJI",
+          "tier": 30
+        },
+        {
+          "code": "LKA",
+          "tier": 30
+        },
+        {
+          "code": "BGR",
+          "tier": 15
+        },
+        {
+          "code": "BWA",
+          "tier": 15
+        },
+        {
+          "code": "CMR",
+          "tier": 15
+        },
+        {
+          "code": "ETH",
+          "tier": 15
+        },
+        {
+          "code": "HND",
+          "tier": 15
+        },
+        {
+          "code": "KHM",
+          "tier": 15
+        },
+        {
+          "code": "MNG",
+          "tier": 15
+        },
+        {
+          "code": "MYS",
+          "tier": 15
+        },
+        {
+          "code": "PRY",
+          "tier": 15
+        },
+        {
+          "code": "SVK",
+          "tier": 15
+        },
+        {
+          "code": "SVN",
+          "tier": 15
+        },
+        {
+          "code": "TZA",
+          "tier": 15
+        },
+        {
+          "code": "ZWE",
+          "tier": 15
+        },
+        {
+          "code": "COL",
+          "tier": 10
+        },
+        {
+          "code": "PAK",
+          "tier": 10
+        },
+        {
+          "code": "PRT",
+          "tier": 10
+        },
+        {
+          "code": "THA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "region-oceania",
+      "prompt": "Which country is in Oceania?",
+      "kind": "region",
+      "answers": [
+        {
+          "code": "MHL",
+          "tier": 100
+        },
+        {
+          "code": "FSM",
+          "tier": 85
+        },
+        {
+          "code": "KIR",
+          "tier": 85
+        },
+        {
+          "code": "TUV",
+          "tier": 60
+        },
+        {
+          "code": "VUT",
+          "tier": 60
+        },
+        {
+          "code": "NRU",
+          "tier": 30
+        },
+        {
+          "code": "PLW",
+          "tier": 30
+        },
+        {
+          "code": "PNG",
+          "tier": 30
+        },
+        {
+          "code": "SLB",
+          "tier": 15
+        },
+        {
+          "code": "TON",
+          "tier": 15
+        },
+        {
+          "code": "WSM",
+          "tier": 15
+        },
+        {
+          "code": "AUS",
+          "tier": 10
+        },
+        {
+          "code": "FJI",
+          "tier": 10
+        },
+        {
+          "code": "NZL",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-tur",
+      "prompt": "Which country shares a land border with Turkey?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "AZE",
+          "tier": 100
+        },
+        {
+          "code": "ARM",
+          "tier": 85
+        },
+        {
+          "code": "BGR",
+          "tier": 85
+        },
+        {
+          "code": "GEO",
+          "tier": 85
+        },
+        {
+          "code": "SYR",
+          "tier": 60
+        },
+        {
+          "code": "GRC",
+          "tier": 30
+        },
+        {
+          "code": "IRQ",
+          "tier": 15
+        },
+        {
+          "code": "IRN",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "border-ita",
+      "prompt": "Which country shares a land border with Italy?",
+      "kind": "border",
+      "answers": [
+        {
+          "code": "SMR",
+          "tier": 100
+        },
+        {
+          "code": "VAT",
+          "tier": 85
+        },
+        {
+          "code": "SVN",
+          "tier": 60
+        },
+        {
+          "code": "CHE",
+          "tier": 30
+        },
+        {
+          "code": "AUT",
+          "tier": 15
+        },
+        {
+          "code": "FRA",
+          "tier": 10
+        }
+      ]
+    },
+    {
+      "id": "lang-greek",
+      "prompt": "Which country has Greek as an official language?",
+      "kind": "language",
+      "answers": [
+        {
+          "code": "CYP",
+          "tier": 100
+        },
+        {
+          "code": "GRC",
+          "tier": 10
+        }
+      ]
+    }
+  ]
+}
