@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light dark;
+
+  --surface-canvas: #f7f7f5;
+  --surface-muted: #ecece8;
+  --text-primary: #18181b;
+  --text-muted: #52525b;
+  --border-subtle: #d4d4d8;
+  --accent: #0f4c81;
+  --focus-ring: #0f4c81;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --radius-md: 6px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-canvas: #111214;
+    --surface-muted: #1b1d21;
+    --text-primary: #f4f4f5;
+    --text-muted: #a1a1aa;
+    --border-subtle: #2c2f36;
+    --accent: #60a5fa;
+    --focus-ring: #60a5fa;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.page {
+  min-height: 100dvh;
+  padding: max(3rem, env(safe-area-inset-top))
+    max(1.5rem, env(safe-area-inset-right))
+    max(3rem, env(safe-area-inset-bottom))
+    max(1.5rem, env(safe-area-inset-left));
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.content {
+  width: 100%;
+  max-width: 56ch;
+  margin-top: clamp(2rem, 12vh, 6rem);
+  margin-left: clamp(0rem, 4vw, 3rem);
+  text-align: left;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  overflow-wrap: break-word;
+}
+
+.lead {
+  margin: 0 0 1.75rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.action-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.primary-button {
+  min-height: 44px;
+  padding: 0.625rem 1.25rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-md);
+  background-color: var(--accent);
+  color: var(--surface-canvas);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.primary-button:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.primary-button:disabled {
+  border-color: var(--border-subtle);
+  background-color: var(--surface-muted);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.status-note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
