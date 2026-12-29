@@ -1,4 +1,8 @@
 import { useEffect, useRef } from 'react'
+import { MAX_SCORE } from '../engine/scoring.ts'
+import { formatDayCount } from '../game/share.ts'
+import { effectiveCurrentStreak } from '../game/streak.ts'
+import type { DailyResultSummary, StreakState } from '../game/streak.ts'
 
 export interface HomeLoadError {
   readonly kind: 'unavailable' | 'error'
@@ -6,23 +10,33 @@ export interface HomeLoadError {
 }
 
 export interface HomeScreenProps {
+  readonly todayKey: string
+  readonly streak: StreakState
+  readonly todayResult: DailyResultSummary | null
   readonly relaxedMode: boolean
   readonly onToggleRelaxedMode: (checked: boolean) => void
   readonly onPlayToday: () => void
+  readonly onViewTodayResult: () => void
+  readonly onStartPractice: () => void
   readonly loadError: HomeLoadError | null
   readonly shouldFocusPlayButton: boolean
   readonly onDidFocusPlayButton: () => void
 }
 
 export default function HomeScreen({
+  todayKey,
+  streak,
+  todayResult,
   relaxedMode,
   onToggleRelaxedMode,
   onPlayToday,
+  onViewTodayResult,
+  onStartPractice,
   loadError,
   shouldFocusPlayButton,
   onDidFocusPlayButton,
 }: HomeScreenProps) {
-  const playButtonRef = useRef<HTMLButtonElement>(null)
+  const primaryButtonRef = useRef<HTMLButtonElement>(null)
   const retryButtonRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
@@ -33,10 +47,13 @@ export default function HomeScreen({
 
   useEffect(() => {
     if (shouldFocusPlayButton && !loadError) {
-      playButtonRef.current?.focus()
+      primaryButtonRef.current?.focus()
       onDidFocusPlayButton()
     }
   }, [shouldFocusPlayButton, loadError, onDidFocusPlayButton])
+
+  const hasStreakHistory = streak.bestStreak > 0
+  const currentStreak = effectiveCurrentStreak(streak, todayKey)
 
   return (
     <section className="home-screen" aria-labelledby="home-title">
@@ -47,6 +64,28 @@ export default function HomeScreen({
         Name a country that fits each clue. Rarer answers earn more points across
         seven daily clues.
       </p>
+
+      {hasStreakHistory ? (
+        <p className="streak-summary">
+          Streak: {formatDayCount(currentStreak)}, best {streak.bestStreak}
+        </p>
+      ) : null}
+
+      {todayResult ? (
+        <div
+          className="status-panel status-panel--muted home-daily-complete"
+          role="region"
+          aria-labelledby="today-complete-heading"
+        >
+          <h2 id="today-complete-heading" className="status-panel-heading">
+            Today&apos;s daily is complete
+          </h2>
+          <p className="status-panel-body">
+            You scored {todayResult.score} / {MAX_SCORE} points on{' '}
+            {todayResult.dayKey}. Daily puzzles can be scored once per day.
+          </p>
+        </div>
+      ) : null}
 
       <div className="home-controls">
         <label htmlFor="relaxed-mode-toggle" className="checkbox-field">
@@ -66,14 +105,32 @@ export default function HomeScreen({
           </span>
         </label>
 
-        <div className="action-group">
+        <div className="action-group action-group--row">
+          {todayResult ? (
+            <button
+              ref={primaryButtonRef}
+              type="button"
+              className="primary-button"
+              onClick={onViewTodayResult}
+            >
+              View today&apos;s result
+            </button>
+          ) : (
+            <button
+              ref={primaryButtonRef}
+              type="button"
+              className="primary-button"
+              onClick={onPlayToday}
+            >
+              Play today
+            </button>
+          )}
           <button
-            ref={playButtonRef}
             type="button"
-            className="primary-button"
-            onClick={onPlayToday}
+            className="secondary-button"
+            onClick={onStartPractice}
           >
-            Play today
+            Practice
           </button>
         </div>
       </div>
@@ -94,8 +151,8 @@ export default function HomeScreen({
           </h2>
           <p className="status-panel-body">
             {loadError.kind === 'unavailable'
-              ? `There is no puzzle file available for ${loadError.dayKey} yet. Check back tomorrow, or retry if today\u2019s schedule was just published.`
-              : 'Check your connection and try again.'}
+              ? `There is no puzzle file available for ${loadError.dayKey} yet. Check back tomorrow, try practice mode, or retry if today\u2019s schedule was just published.`
+              : 'Check your connection and try again, or play practice mode.'}
           </p>
           <button
             ref={retryButtonRef}

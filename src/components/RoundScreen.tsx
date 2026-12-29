@@ -17,6 +17,7 @@ import type { PlayingState } from '../game/gameState.ts'
 const COUNTRY_DATALIST_ID = 'country-name-options'
 
 export interface RoundScreenProps {
+  readonly mode?: 'daily' | 'practice'
   readonly state: PlayingState
   readonly onInputChange: (value: string) => void
   readonly onSubmitAnswer: () => void
@@ -28,6 +29,7 @@ export interface RoundScreenProps {
 }
 
 export default function RoundScreen({
+  mode = 'daily',
   state,
   onInputChange,
   onSubmitAnswer,
@@ -147,7 +149,9 @@ export default function RoundScreen({
 
       <header className="round-header">
         <h1 id="round-heading" className="round-heading">
-          Clue {clueNumber} of {totalClues}
+          {mode === 'practice'
+            ? `Practice - Clue ${clueNumber} of ${totalClues}`
+            : `Clue ${clueNumber} of ${totalClues}`}
         </h1>
         {canPause(state) && !state.paused ? (
           <button

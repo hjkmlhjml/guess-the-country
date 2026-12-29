@@ -8,6 +8,7 @@ import {
   canPause,
   createInitialPlayingState,
   currentClueOf,
+  formatAcceptedAnswers,
   formatRoundOutcomeLabel,
   getCrossedTimerAnnouncement,
   isFinishedPlaying,
@@ -254,5 +255,44 @@ describe('relaxed mode and full 7-round progression', () => {
     expect(summary.totalPoints).toBe(320)
     expect(formatRoundOutcomeLabel(summary.rounds[0])).toBe('Cyprus')
     expect(formatRoundOutcomeLabel(summary.rounds[5])).toBe('Skipped')
+  })
+})
+
+describe('formatAcceptedAnswers', () => {
+  it('lists highest-tier answers first and caps display at 3 names', () => {
+    const singleClue: Clue = {
+      id: 'single',
+      prompt: 'Single?',
+      answers: [{ code: 'CYP', tier: 100 }],
+    }
+    expect(formatAcceptedAnswers(singleClue)).toBe('Accepted answer: Cyprus')
+
+    const threeClue: Clue = {
+      id: 'three',
+      prompt: 'Three?',
+      answers: [
+        { code: 'GRC', tier: 10 },
+        { code: 'CYP', tier: 100 },
+        { code: 'FRA', tier: 60 },
+      ],
+    }
+    expect(formatAcceptedAnswers(threeClue)).toBe(
+      'Accepted answers: Cyprus, France, Greece',
+    )
+
+    const manyClue: Clue = {
+      id: 'many',
+      prompt: 'Many?',
+      answers: [
+        { code: 'PER', tier: 10 },
+        { code: 'FRA', tier: 100 },
+        { code: 'VEN', tier: 60 },
+        { code: 'SUR', tier: 85 },
+        { code: 'GUY', tier: 60 },
+      ],
+    }
+    expect(formatAcceptedAnswers(manyClue)).toBe(
+      'Accepted answers: France, Suriname, Guyana (+2 more)',
+    )
   })
 })

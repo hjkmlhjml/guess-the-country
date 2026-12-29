@@ -391,3 +391,42 @@ export function formatRoundOutcomeLabel(round: RoundResult): string {
   }
   return 'Skipped'
 }
+
+export function formatAcceptedAnswers(clue: Clue, maxCount: number = 3): string {
+  if (clue.answers.length === 0 || maxCount <= 0) {
+    return ''
+  }
+
+  const sorted = [...clue.answers].sort((a, b) => {
+    if (b.tier !== a.tier) {
+      return b.tier - a.tier
+    }
+    const nameA = findCountry(a.code)?.name ?? a.code
+    const nameB = findCountry(b.code)?.name ?? b.code
+    return nameA < nameB ? -1 : nameA > nameB ? 1 : 0
+  })
+
+  const uniqueNames: string[] = []
+  const seen = new Set<string>()
+  for (const answer of sorted) {
+    const name = findCountry(answer.code)?.name ?? answer.code
+    if (!seen.has(name)) {
+      seen.add(name)
+      uniqueNames.push(name)
+    }
+  }
+
+  if (uniqueNames.length === 0) {
+    return ''
+  }
+
+  const shown = uniqueNames.slice(0, maxCount)
+  if (uniqueNames.length === 1) {
+    return `Accepted answer: ${shown[0]}`
+  }
+  if (uniqueNames.length <= maxCount) {
+    return `Accepted answers: ${shown.join(', ')}`
+  }
+  const remaining = uniqueNames.length - maxCount
+  return `Accepted answers: ${shown.join(', ')} (+${remaining} more)`
+}
