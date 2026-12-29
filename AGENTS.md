@@ -34,4 +34,4 @@ Before making changes, read the relevant folders there:
 - **Commands:** `npm run dev`, `npm run lint` (`oxlint`), `npm run build` (`tsc -b && vite build`), `npm run preview`.
 - **Deploy target:** Public GitHub Pages project site at `https://hjkmlhjml.github.io/guess-the-country/` (Vite `base: '/guess-the-country/'`), deployed from `dist/` by `.github/workflows/deploy.yml`.
 - **Do not touch manually:** `dist/` and `node_modules/` (generated and gitignored).
-- **Commit attribution:** author commits for changes Luca directs as `Luca Shapiro <125486722+hjkmlhjml@users.noreply.github.com>` and changes Patrick directs as `Patrick Goodwin <pattygsocials@gmail.com>`. Do not rely on the global git config on the droplet, which is set to Patrick.
+- **Commit attribution:** author each commit as the person who sent the request message (Patrick or Luca) unless that message states otherwise. Use `Luca Shapiro <125486722+hjkmlhjml@users.noreply.github.com>` for Luca and `Patrick Goodwin <pattygsocials@gmail.com>` for Patrick; do not rely on the droplet's global git config.
